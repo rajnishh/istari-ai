@@ -3,6 +3,15 @@
     <channel>
         <title>Warden</title>
         <item>
+            <title>1.2.6</title>
+            <pubDate>Wed, 09 Dec 2026 03:30:04 +0400</pubDate>
+            <sparkle:version>202612090328</sparkle:version>
+            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.6.md</sparkle:releaseNotesLink>
+            <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.6.dmg" length="10569808" type="application/octet-stream" sparkle:edSignature="QaY0HPqJyWbdWZd+qW43PHS19eoACkk8C8owzKKwEeXLYO0XsJXtM6mNbR8m8F63y755qSUBqd+6hCU8OeE1Bg=="/>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Thu, 26 Nov 2026 09:50:46 +0400</pubDate>
             <sparkle:version>202611260949</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.1.md</sparkle:releaseNotesLink>
             <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.1.dmg" length="10243134" type="application/octet-stream" sparkle:edSignature="0OfDLoclHWo3fbT9CJOXzxplnR5feaE1fyrKUJsz9U+W/FEJQyA9euwf+NIBL8GuEN7I9TzU3X58JWkUBdG7Cg=="/>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Mon, 23 Nov 2026 21:15:26 +0400</pubDate>
-            <sparkle:version>202611232113</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.0.md</sparkle:releaseNotesLink>
-            <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.0.dmg" length="10136336" type="application/octet-stream" sparkle:edSignature="DtgEP7znk7RKCQzi+Pw1w4v/rBqQBWxYWY1Aj1uqzYXIiLqQeJgI5WLFmz8EBN6nJvOb34jAiCAfVi+PI4JKAA=="/>
         </item>
     </channel>
 </rss>
