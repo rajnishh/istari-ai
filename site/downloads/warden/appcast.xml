@@ -3,6 +3,16 @@
     <channel>
         <title>Warden</title>
         <item>
+            <title>1.3.0-beta.5</title>
+            <pubDate>Mon, 14 Dec 2026 01:10:45 +0400</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612140109</sparkle:version>
+            <sparkle:shortVersionString>1.3.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.3.0-beta.5.md</sparkle:releaseNotesLink>
+            <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.3.0-beta.5.dmg" length="13453221" type="application/octet-stream" sparkle:edSignature="4HxZQt1uLDD7bCgOjqVUWjC0TxIl8oex4FDR0P4fdl4DlvLIBDqbEKH+y0lBIygesVaSmngJEm9tpYFjmjVgCg=="/>
+        </item>
+        <item>
             <title>1.3.0-beta.4</title>
             <pubDate>Sun, 13 Dec 2026 16:57:11 +0400</pubDate>
             <sparkle:channel>beta</sparkle:channel>
