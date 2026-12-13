@@ -1,0 +1,2 @@
+- Restart idle build helpers has its own switch in Settings → Memory.
+- Under 3 GB free, the disk alert comes once a low-disk spell and updates that same notification.
