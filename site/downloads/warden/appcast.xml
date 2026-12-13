@@ -13,6 +13,15 @@
             <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.3.0-beta.2.dmg" length="11460412" type="application/octet-stream" sparkle:edSignature="YPB7sSSbo6xbcjlz3cBmd6oTLjitsWAhUNSRNpk93fPoYv/sqfFMwLvsXuodogM6S7wf8TXcDoo2VVoGCK3rAQ=="/>
         </item>
         <item>
+            <title>1.2.11</title>
+            <pubDate>Sun, 13 Dec 2026 08:02:15 +0400</pubDate>
+            <sparkle:version>202612130800</sparkle:version>
+            <sparkle:shortVersionString>1.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.11.md</sparkle:releaseNotesLink>
+            <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.11.dmg" length="10767802" type="application/octet-stream" sparkle:edSignature="U6WXrJo8g+03ezx6tzlOKBouB1mXZlOjEQyWW9Gocxmi1A2o1x61vR0IYqUA0C0ha3gmcLS5BHGi8nYUUtpDCw=="/>
+        </item>
+        <item>
             <title>1.2.10</title>
             <pubDate>Sun, 13 Dec 2026 00:49:57 +0400</pubDate>
             <sparkle:version>202612130048</sparkle:version>
@@ -29,15 +38,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.9.md</sparkle:releaseNotesLink>
             <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.9.dmg" length="10724384" type="application/octet-stream" sparkle:edSignature="B/LUS0z0Y+Knddfx1eTA0ZvJ7u35pCqs7DBl4Mb71ruLCXd3t8brS/oZW0ULrM94jD6a7/i76fvkLEv6bQSkDA=="/>
-        </item>
-        <item>
-            <title>1.2.8</title>
-            <pubDate>Sat, 12 Dec 2026 17:47:51 +0400</pubDate>
-            <sparkle:version>202612121746</sparkle:version>
-            <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://istari-ai.dev/downloads/warden/Warden-1.2.8.md</sparkle:releaseNotesLink>
-            <enclosure url="https://istari-ai.dev/downloads/warden/Warden-1.2.8.dmg" length="10705601" type="application/octet-stream" sparkle:edSignature="PuNlEFDZzZUO6Pd+uTRTRXDAPlEuqMeQ2oJi0F4P6MPCSVqtpMrDe6wS+r2GdTvL7RNN1kx+PR44lRg7wVWZAw=="/>
         </item>
     </channel>
 </rss>
